@@ -1,8 +1,8 @@
 # Kimchi premium history: every day since 2017
 
-The kimchi premium (Korea premium) of bitcoin at the daily close: how much more it cost in won on Upbit than in dollars on Binance. 3,378 days, from 2017-09-25 to 2026-12-24, rebuilt every day.
+The kimchi premium (Korea premium) of bitcoin at the daily close: how much more it cost in won on Upbit than in dollars on Binance. 3,379 days, from 2017-09-25 to 2026-12-25, rebuilt every day.
 
-**Latest close:** +0.73% on 2026-12-24. Average of the last 30 days: +1.86%. **Now, with ETH, XRP, SOL, DOGE and USDT:** [cryptomarkets.cc/kimchi-premium](https://cryptomarkets.cc/kimchi-premium)
+**Latest close:** +0.96% on 2026-12-25. Average of the last 30 days: +1.86%. **Now, with ETH, XRP, SOL, DOGE and USDT:** [cryptomarkets.cc/kimchi-premium](https://cryptomarkets.cc/kimchi-premium)
 
 ![Kimchi premium of bitcoin by day](chart.svg)
 
